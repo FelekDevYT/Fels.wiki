@@ -16,4 +16,8 @@ Commands:<br>
     5.create variable(var a = 6)
 
     6.readKey - read key
+
+    7.bepp - bepp statement1 statemtn2
+
+    8.fif -statemtnt1 == statement2(==;!=;>;<;<=;>=)
 </pre>
