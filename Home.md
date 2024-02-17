@@ -1,5 +1,5 @@
 #Viki of Fels 1.1<br>
-
+<pre>
 Commands:<br>
     1.writeln statement1 action statement2<br>
     writeln "statement"<br>
@@ -16,3 +16,4 @@ Commands:<br>
     5.create variable(var a = 6)
 
     6.readKey - read key
+</pre>
