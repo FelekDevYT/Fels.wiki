@@ -1,6 +1,6 @@
 #Viki of Fels 1.1<br>
 
-Commands:
+Commands:<br>
     1.writeln statement1 action statement2<br>
     writeln "statement"<br>
     writeln variable<br>
